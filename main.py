@@ -7,8 +7,8 @@ Writes a single-sentence error message about an everyday human problem
 from pathlib import Path
 
 ENTRY = (
-    "Error 0x000000SNOOZE: Alarm acknowledged, body declined to install "
-    "the update and requested five more minutes."
+    "Error 0x000000SNOOZE: Alarm acknowledged, body declined the update "
+    "and applied for five more minutes of sleep, indefinitely."
 )
 
 

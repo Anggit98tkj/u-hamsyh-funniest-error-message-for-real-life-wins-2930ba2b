@@ -4,7 +4,7 @@
 
 # Funniest Error Message for Real Life Wins
 
-A single-sentence error message for an everyday human problem: the morning alarm. The alarm is acknowledged, but the body declines to install the update and asks for five more minutes.
+A single-sentence error message for an everyday human problem: the morning alarm. The alarm is acknowledged, but the body declines the update and applies for five more minutes of sleep, indefinitely.
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b).
 
